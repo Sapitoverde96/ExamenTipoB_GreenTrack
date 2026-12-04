@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ExamenTipoB_GreenTrack" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.ExamenTipoB_GreenTrack" parent="Base.Theme.ExamenTipoB_GreenTrack" />
+
+    <style name="CampoVerde" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/verde_primario</item>
+        <item name="hintTextColor">@color/verde_primario</item>
+        <item name="cursorColor">@color/verde_primario</item>
+    </style>
+
+    <style name="DesplegableVerde" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxStrokeColor">@color/verde_primario</item>
+        <item name="hintTextColor">@color/verde_primario</item>
+        <item name="endIconTint">@color/verde_primario</item>
+    </style>
+</resources>

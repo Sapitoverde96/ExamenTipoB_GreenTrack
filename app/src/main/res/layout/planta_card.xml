@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:padding="12dp"
+    android:background="@drawable/bg_card"
+    >
+
+    <ImageView
+        android:id="@+id/imgPlanta"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:padding="4dp"
+        android:background="@drawable/bg_image_round"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:src="@drawable/planta_ficus"
+        />
+
+    <TextView
+        android:id="@+id/tvNombre"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/texto_primario"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toEndOf="@id/imgPlanta"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:text="Ficus"
+        />
+
+    <TextView
+        android:id="@+id/tvUbicacion"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="15sp"
+        android:textColor="@color/texto_secundario"
+        app:layout_constraintTop_toBottomOf="@id/tvNombre"
+        app:layout_constraintStart_toStartOf="@id/tvNombre"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:text="Recibidor"
+        />
+
+    <TextView
+        android:id="@+id/tvUltimoRiego"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textSize="15sp"
+        android:textColor="@color/texto_secundario"
+        app:layout_constraintTop_toBottomOf="@id/tvUbicacion"
+        app:layout_constraintStart_toStartOf="@id/tvNombre"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:text="Último riego: 29/11/2026 - 08:45"
+        />
+
+    <TextView
+        android:id="@+id/tvEstado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:background="@drawable/bg_status_healthy"
+        android:textColor="@color/exito_texto"
+        app:layout_constraintTop_toBottomOf="@id/tvUltimoRiego"
+        app:layout_constraintStart_toStartOf="@id/tvNombre"
+        tools:text="Saludable"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
